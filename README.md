@@ -414,7 +414,9 @@ The Streamlit application loads these files at runtime and uses them to process 
 BS Artificial Intelligence Student
 University of Agriculture Peshawar
 
-GitHub: `maddo19`
-LinkedIn: `ahmad-aziz-217742351`
+## Connect with Me
 
+- **GitHub:** [ahmadzubi2299](https://github.com/ahmadzubi2299)
+- **LinkedIn:** [Ahmad Aziz](https://www.linkedin.com/in/ahmad-aziz-217742351/)
+- **Kaggle:** [codermaddo](https://www.kaggle.com/codermaddo)
 
